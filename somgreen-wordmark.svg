@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">SomGreen Landscapes</title>
+  <desc id="desc">The SomGreen Landscapes company name in elegant green typography.</desc>
+  <defs>
+    <linearGradient id="green" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#06482b"/>
+      <stop offset="0.55" stop-color="#08733f"/>
+      <stop offset="1" stop-color="#78a83b"/>
+    </linearGradient>
+  </defs>
+  <text x="600" y="288" text-anchor="middle" fill="url(#green)" font-family="Georgia, 'Times New Roman', serif" font-size="142" font-weight="700" letter-spacing="-3">SOMGREEN</text>
+  <text x="600" y="390" text-anchor="middle" fill="#164d31" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="13">LANDSCAPES</text>
+</svg>
